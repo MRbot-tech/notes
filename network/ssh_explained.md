@@ -109,7 +109,7 @@
 
 ## 📌 Final Understanding
 
-	ssh and sftp are more secure remote access protocl but it is danger if missconfigurd 
+	ssh and sftp are more secure remote access/remote file transfer protocl but it is danger if missconfigurd 
 
 ---
 
